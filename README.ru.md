@@ -41,6 +41,20 @@
       <source media="(prefers-color-scheme: light)" srcset="assets/link-monkeytype-light.svg" />
       <img alt="Monkeytype 120 WPM" src="assets/link-monkeytype-dark.svg" height="32" />
     </picture>
+  </a>&nbsp;
+  <a href="https://www.codewars.com/users/g4rn0x">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-codewars-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-codewars-light.svg" />
+      <img alt="Codewars" src="assets/link-codewars-dark.svg" height="32" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://leetcode.com/u/1y4jyWsptL/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-leetcode-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-leetcode-light.svg" />
+      <img alt="LeetCode" src="assets/link-leetcode-dark.svg" height="32" />
+    </picture>
   </a>
 </p>
 
