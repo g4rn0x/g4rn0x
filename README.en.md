@@ -94,7 +94,3 @@
     <img alt="GitHub languages and activity" src="assets/activity-en-dark.svg" width="100%" />
   </picture>
 </p>
-
-## Currently Digging Deeper Into
-
-Entity Framework Core (`IQueryable`, `AsNoTracking`, loading strategies, migrations), C# concurrency and synchronization, CLR/GC internals, SQL Server query tuning, and C# problem solving (CodeWars / LeetCode). Also comfortable with UML/ER/BPMN modeling and Agile/Scrum workflows.

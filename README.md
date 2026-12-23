@@ -94,7 +94,3 @@
     <img alt="Языки и активность на GitHub" src="assets/activity-ru-dark.svg" width="100%" />
   </picture>
 </p>
-
-## Что сейчас углубляю
-
-Entity Framework Core (`IQueryable`, `AsNoTracking`, загрузка связей, миграции), многопоточность и синхронизацию в C#, устройство CLR/GC, оптимизацию запросов в SQL Server и алгоритмические задачи на C# (CodeWars / LeetCode). Из смежного знакомы UML/ER/BPMN и процессы Agile/Scrum.
