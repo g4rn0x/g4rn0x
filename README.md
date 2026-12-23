@@ -3,10 +3,12 @@
   <img src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-512BD4?style=flat-square&labelColor=3B1F9E" alt="Русский" />
 </p>
 
-<h1 align="center">Владислав Колесник</h1>
-
 <p align="center">
-  .NET Backend Developer &nbsp;&middot;&nbsp; C# / ASP.NET Core / MS SQL Server
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ru-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-ru-light.svg" />
+    <img alt="Владислав Колесник — .NET Backend Developer" src="assets/banner-ru-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -19,7 +21,7 @@
 
 Учусь на 3-м курсе БГУИР (ФИТУ, «Системы управления информацией»), живу в Минске. Основной фокус — backend на **.NET** и реляционные базы данных. Стараюсь разбираться не только в том, как написать рабочий эндпоинт, но и что происходит ниже: `async`/`await`, память и GC в CLR, транзакции, блокировки и планы запросов в SQL Server.
 
-Английский — **B1** (документация, профильные курсы, переписка). Печатаю **120 WPM** ([Monkeytype](https://monkeytype.com/profile/GarNOx21)).
+Английский — **B1** (документация, профильные курсы, переписка).
 
 ## Стек
 
@@ -31,20 +33,32 @@
 
 ## Проекты
 
-### [TypingTrainer](https://github.com/g4rn0x/TypingTrainer)
-Веб-тренажер слепой печати. **ASP.NET Core (.NET 10) Minimal API**, чистый **ADO.NET**, **MS SQL Server**, SPA на Vanilla JS (без фреймворков), **53 теста MSTest**. В отдельной ветке `desktop-ado-net` осталась старая десктопная версия на WPF/MVVM.
+<p align="center">
+  <a href="https://github.com/g4rn0x/TypingTrainer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-typing-ru-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-typing-ru-light.svg" />
+      <img alt="TypingTrainer" src="assets/card-typing-ru-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-- Архитектура разделена на `Domain`, `DAL`, `BLL` и `WebApi`; кастомные middleware для ошибок, логирования и rate limiting.
-- Поклавишная телеметрия (`Dwell Time`, `Flight Time`) уходит в `Channel<T>`, разбирается в `BackgroundService` через `IServiceScopeFactory` (без Captive Dependency) и сбрасывается в БД пакетом через `SqlBulkCopy`.
-- Явные транзакции в ADO.NET и хранимая процедура `sp_SaveTypingSession` с `SET XACT_ABORT ON`.
-- Авторизация с PBKDF2-SHA512 (100 000 итераций, 128-битная соль, `FixedTimeEquals`) и подтверждением почты по SMTP.
-- Разбор ошибок через расстояние Левенштейна (DP с backtracking), потокобезопасный `Trie`, `QuickSort<T>`, экспорт таблицы лидеров в `.xlsx` (ClosedXML), RU/EN словари.
-
-### [Me and my Blade](https://github.com/g4rn0x/Me-and-my-Blade)
-Личный FPS melee action на **C# / Unity 6** (URP, New Input System). Сделал общую для игрока и врагов боевую систему (`MeleeWeapon`, `Health`, `Concentration`, `Parry`): физические триггеры, блок, идеальное парирование, пробитие стойки и AI с адаптивным шансом парирования. Начал проект после *Unity Essentials* и *Junior Programmer* на Unity Learn.
-
-### [SomeFantasyCrap](https://github.com/g4rn0x/SomeFantasyCrap)
-Курсовая текстовая приключенческая игра на **C++17**, **Qt6** (`CMake`) и **SQLite**. Тексты, сохранения и статистика лежат в базе; к проекту делал Use Case спецификации и диаграммы в draw.io.
+<p align="center">
+  <a href="https://github.com/g4rn0x/Me-and-my-Blade">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-blade-ru-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-blade-ru-light.svg" />
+      <img alt="Me and my Blade" src="assets/card-blade-ru-dark.svg" width="49%" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/g4rn0x/SomeFantasyCrap">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-quest-ru-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-quest-ru-light.svg" />
+      <img alt="SomeFantasyCrap" src="assets/card-quest-ru-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
 ## Что сейчас углубляю
 

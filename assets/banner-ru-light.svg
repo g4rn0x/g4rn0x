@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" role="img" aria-label="Владислав Колесник - .NET Backend Developer">
+  <defs>
+    <linearGradient id="b-ru-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="b-ru-light-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#512BD4"/>
+      <stop offset="100%" stop-color="#0969DA"/>
+    </linearGradient>
+    <radialGradient id="b-ru-light-glow" cx="12%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#512BD4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#512BD4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b-ru-light-glow2" cx="88%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="b-ru-light-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#C7D0DB" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="b-ru-light-clip">
+      <rect x="0.5" y="0.5" width="839" height="195" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#b-ru-light-clip)">
+    <rect width="840" height="196" fill="url(#b-ru-light-bg)"/>
+    <rect width="840" height="196" fill="url(#b-ru-light-dots)"/>
+    <rect width="840" height="196" fill="url(#b-ru-light-glow)"/>
+    <rect width="840" height="196" fill="url(#b-ru-light-glow2)"/>
+    <rect x="0" y="0" width="4" height="196" fill="url(#b-ru-light-bar)"/>
+
+    <!-- Left identity block -->
+    <text x="34" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6E7781">// g4rn0x  ·  Минск, Беларусь</text>
+    <text x="34" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#1F2328">Владислав Колесник</text>
+    <text x="34" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#512BD4">.NET Backend Developer<tspan fill="#6E7781" font-weight="400" dx="10">·</tspan><tspan fill="#57606A" font-weight="400" dx="10">C#  /  ASP.NET Core  /  MS SQL Server</tspan></text>
+
+    <rect x="34" y="140" width="107" height="24" rx="6" fill="#F3EFFE" stroke="#C4B5FD" stroke-width="1"/><text x="87.5" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#512BD4" text-anchor="middle">БГУИР · ФИТУ</text><rect x="149" y="140" width="80" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="189.0" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#24292F" text-anchor="middle">English B1</text><rect x="237" y="140" width="63" height="24" rx="6" fill="#EBF5FF" stroke="#A9D1FF" stroke-width="1"/><text x="268.5" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#0969DA" text-anchor="middle">120 WPM</text>
+
+    <!-- Right minimal code card -->
+    <g transform="translate(534, 30)">
+      <rect x="0" y="0" width="276" height="136" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+      <rect x="0" y="0" width="276" height="28" rx="10" fill="#EBEEF2"/>
+      <rect x="0" y="18" width="276" height="10" fill="#EBEEF2"/>
+      <line x1="0" y1="28" x2="276" y2="28" stroke="#D0D7DE" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#FF5F56" fill-opacity="0.85"/>
+      <circle cx="30" cy="14" r="4" fill="#FFBD2E" fill-opacity="0.85"/>
+      <circle cx="44" cy="14" r="4" fill="#27C93F" fill-opacity="0.85"/>
+      <text x="262" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#6E7781" text-anchor="end">Profile.cs</text>
+
+      <text x="16" y="53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#6F42C1" xml:space="preserve">public record <tspan fill="#0550AE">Profile</tspan><tspan fill="#24292F">(</tspan></text>
+      <text x="28" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0550AE" xml:space="preserve">string<tspan fill="#24292F"> Stack = </tspan><tspan fill="#0A3069">&quot;C# / .NET&quot;</tspan><tspan fill="#24292F">,</tspan></text>
+      <text x="28" y="95" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0550AE" xml:space="preserve">string<tspan fill="#24292F"> Db    = </tspan><tspan fill="#0A3069">&quot;SQL Server&quot;</tspan><tspan fill="#24292F">,</tspan></text>
+      <text x="28" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0550AE" xml:space="preserve">int   <tspan fill="#24292F"> Wpm   = </tspan><tspan fill="#953800">120</tspan><tspan fill="#24292F">);</tspan></text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="195" rx="14" fill="none" stroke="#D8DEE4" stroke-width="1"/>
+</svg>

@@ -3,10 +3,12 @@
   <a href="README.md"><img src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-21262D?style=flat-square&labelColor=161B22" alt="Русский" /></a>
 </p>
 
-<h1 align="center">Vladislav Kolesnik</h1>
-
 <p align="center">
-  .NET Backend Developer &nbsp;&middot;&nbsp; C# / ASP.NET Core / MS SQL Server
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-en-light.svg" />
+    <img alt="Vladislav Kolesnik — .NET Backend Developer" src="assets/banner-en-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -19,7 +21,7 @@
 
 3rd-year student at BSUIR (FITU, Information Control Systems), based in Minsk. My main focus is **.NET backend** and relational databases. I like knowing what actually happens beneath an endpoint: `async`/`await`, CLR memory and GC, SQL Server transactions, locking, and query plans.
 
-English **B1** (docs, technical courses, written communication). Typing speed: **120 WPM** ([Monkeytype](https://monkeytype.com/profile/GarNOx21)).
+English **B1** (docs, technical courses, written communication).
 
 ## Stack
 
@@ -31,20 +33,32 @@ English **B1** (docs, technical courses, written communication). Typing speed: *
 
 ## Projects
 
-### [TypingTrainer](https://github.com/g4rn0x/TypingTrainer)
-Web touch-typing trainer built with **ASP.NET Core (.NET 10) Minimal API**, raw **ADO.NET**, **MS SQL Server**, a framework-free Vanilla JS SPA, and **53 MSTest tests**. An archived WPF/MVVM desktop version lives on the `desktop-ado-net` branch.
+<p align="center">
+  <a href="https://github.com/g4rn0x/TypingTrainer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-typing-en-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-typing-en-light.svg" />
+      <img alt="TypingTrainer" src="assets/card-typing-en-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-- Split into `Domain`, `DAL`, `BLL`, and `WebApi`, with custom middleware for exceptions, logging, and rate limiting.
-- Keystroke telemetry (`Dwell Time`, `Flight Time`) flows through `Channel<T>` into a `BackgroundService` (resolving scoped repositories via `IServiceScopeFactory` to avoid Captive Dependency) and batch-inserts with `SqlBulkCopy`.
-- Explicit ADO.NET transactions and a `sp_SaveTypingSession` stored procedure using `SET XACT_ABORT ON`.
-- Auth with PBKDF2-SHA512 (100k iterations, 128-bit salt, `FixedTimeEquals`) and SMTP email verification.
-- Mistake analysis via Levenshtein distance (DP + backtracking), a thread-safe `Trie`, generic `QuickSort<T>`, `.xlsx` leaderboard export (ClosedXML), and RU/EN wordlists.
-
-### [Me and my Blade](https://github.com/g4rn0x/Me-and-my-Blade)
-Personal first-person melee action game in **C# / Unity 6** (URP, New Input System). Built a shared combat core (`MeleeWeapon`, `Health`, `Concentration`, `Parry`) for player and enemies: physical trigger hitboxes, blocking, deflects, posture breaks, and AI with adaptive parry chance. Started after completing *Unity Essentials* and *Junior Programmer* on Unity Learn.
-
-### [SomeFantasyCrap](https://github.com/g4rn0x/SomeFantasyCrap)
-Coursework text adventure game in **C++17**, **Qt6** (`CMake`), and **SQLite**. Narrative content, saves, and stats live in SQLite; also put together Use Case specs and draw.io diagrams for it.
+<p align="center">
+  <a href="https://github.com/g4rn0x/Me-and-my-Blade">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-blade-en-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-blade-en-light.svg" />
+      <img alt="Me and my Blade" src="assets/card-blade-en-dark.svg" width="49%" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/g4rn0x/SomeFantasyCrap">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-quest-en-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-quest-en-light.svg" />
+      <img alt="SomeFantasyCrap" src="assets/card-quest-en-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
 ## Currently Digging Deeper Into
 

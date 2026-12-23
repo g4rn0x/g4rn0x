@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="160" viewBox="0 0 412 160" role="img" aria-label="Me and my Blade">
+  <defs>
+    <clipPath id="mc-blade-en-light-clip">
+      <rect x="0.5" y="0.5" width="411" height="159" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mc-blade-en-light-clip)">
+    <rect width="412" height="160" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="412" height="3" fill="#512BD4"/>
+
+    <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#1F2328">Me and my Blade</text>
+    <rect x="328" y="21" width="60" height="20" rx="6" fill="#F3EFFE" stroke="#C4B5FD" stroke-width="1"/><text x="358.0" y="34.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#512BD4" text-anchor="middle">Unity 6</text>
+
+    <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Personal FPS melee action. Shared combat core:</text><text x="24" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">trigger hitboxes, deflects, and adaptive AI.</text>
+
+    <rect x="24" y="121" width="31" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="39.5" y="135.7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#24292F" text-anchor="middle">C#</text><rect x="62" y="121" width="38" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="81.0" y="135.7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#24292F" text-anchor="middle">URP</text><rect x="107" y="121" width="124" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="169.0" y="135.7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#24292F" text-anchor="middle">New Input System</text>
+  </g>
+  <rect x="0.5" y="0.5" width="411" height="159" rx="12" fill="none" stroke="#D8DEE4" stroke-width="1"/>
+</svg>
