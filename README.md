@@ -1,6 +1,15 @@
 <p align="right">
-  <a href="README.en.md"><img src="https://img.shields.io/badge/EN-English-21262D?style=flat-square&labelColor=161B22" alt="English" /></a>
-  <img src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-512BD4?style=flat-square&labelColor=3B1F9E" alt="Русский" />
+  <a href="README.en.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/lang-en-idle-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/lang-en-idle-light.svg" />
+      <img alt="English" src="assets/lang-en-idle-dark.svg" height="28" />
+    </picture>
+  </a>&nbsp;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lang-ru-active-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/lang-ru-active-light.svg" />
+    <img alt="Русский" src="assets/lang-ru-active-dark.svg" height="28" />
+  </picture>
 </p>
 
 <p align="center">
@@ -12,24 +21,40 @@
 </p>
 
 <p align="center">
-  <a href="mailto:vladkolesniik@gmail.com"><img src="https://img.shields.io/badge/Email-vladkolesniik%40gmail.com-24292F?style=flat-square&labelColor=161B22" alt="Email" /></a>
-  <a href="https://rabota.by/resume/276e5a2fff10c6fd2a0039ed1f556461334570"><img src="https://img.shields.io/badge/Rabota.by-Resume-24292F?style=flat-square&labelColor=161B22" alt="Rabota.by" /></a>
-  <a href="https://monkeytype.com/profile/GarNOx21"><img src="https://img.shields.io/badge/Monkeytype-120%20WPM-512BD4?style=flat-square&labelColor=3B1F9E" alt="Monkeytype 120 WPM" /></a>
+  <a href="mailto:vladkolesniik@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg" />
+      <img alt="vladkolesniik@gmail.com" src="assets/link-email-dark.svg" height="32" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://rabota.by/resume/276e5a2fff10c6fd2a0039ed1f556461334570">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-ru-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-resume-ru-light.svg" />
+      <img alt="Rabota.by" src="assets/link-resume-ru-dark.svg" height="32" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://monkeytype.com/profile/GarNOx21">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-monkeytype-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-monkeytype-light.svg" />
+      <img alt="Monkeytype 120 WPM" src="assets/link-monkeytype-dark.svg" height="32" />
+    </picture>
+  </a>
 </p>
 
----
-
-Учусь на 3-м курсе БГУИР (ФИТУ, «Системы управления информацией»), живу в Минске. Основной фокус — backend на **.NET** и реляционные базы данных. Стараюсь разбираться не только в том, как написать рабочий эндпоинт, но и что происходит ниже: `async`/`await`, память и GC в CLR, транзакции, блокировки и планы запросов в SQL Server.
-
-Английский — **B1** (документация, профильные курсы, переписка).
+Учусь на 3-м курсе БГУИР (ФИТУ, «Системы управления информацией»), живу в Минске. Основной фокус — backend на **.NET** и реляционные базы данных. Стараюсь разбираться не только в том, как написать рабочий эндпоинт, но и что происходит ниже: `async`/`await`, память и GC в CLR, транзакции, блокировки и планы запросов в SQL Server. Английский — **B1**.
 
 ## Стек
 
-| | |
-| :--- | :--- |
-| **.NET & Backend** | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![.NET](https://img.shields.io/badge/.NET%2010%20%2F%208-512BD4?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square) ![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=flat-square) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square) ![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=flat-square) ![MSTest](https://img.shields.io/badge/MSTest-512BD4?style=flat-square) |
-| **БД** | ![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-1F4E79?style=flat-square) ![T-SQL](https://img.shields.io/badge/T--SQL-1F4E79?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F4E79?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1F4E79?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-1F4E79?style=flat-square) |
-| **Прочее** | ![C++](https://img.shields.io/badge/C%2B%2B17-30363D?style=flat-square) ![Qt](https://img.shields.io/badge/Qt6-30363D?style=flat-square) ![Python](https://img.shields.io/badge/Python-30363D?style=flat-square) ![Unity](https://img.shields.io/badge/Unity-30363D?style=flat-square) ![JavaScript](https://img.shields.io/badge/Vanilla%20JS-30363D?style=flat-square) ![Git](https://img.shields.io/badge/Git-30363D?style=flat-square) |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-ru-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-ru-light.svg" />
+    <img alt="Стек: C#, .NET 10/8, ASP.NET Core, ADO.NET, EF Core, LINQ, MSTest, MS SQL Server, T-SQL, PostgreSQL, MySQL, SQLite, C++17, Qt6, Python, Unity, Vanilla JS, Git" src="assets/stack-ru-dark.svg" width="100%" />
+  </picture>
+</p>
 
 ## Проекты
 
@@ -58,6 +83,16 @@
       <img alt="SomeFantasyCrap" src="assets/card-quest-ru-dark.svg" width="49%" />
     </picture>
   </a>
+</p>
+
+## Активность
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-ru-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-ru-light.svg" />
+    <img alt="Языки и активность на GitHub" src="assets/activity-ru-dark.svg" width="100%" />
+  </picture>
 </p>
 
 ## Что сейчас углубляю

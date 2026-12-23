@@ -31,14 +31,12 @@
     <rect width="840" height="196" fill="url(#b-en-light-glow2)"/>
     <rect x="0" y="0" width="4" height="196" fill="url(#b-en-light-bar)"/>
 
-    <!-- Left identity block -->
     <text x="34" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6E7781">// g4rn0x  ·  Minsk, Belarus</text>
     <text x="34" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#1F2328">Vladislav Kolesnik</text>
-    <text x="34" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#512BD4">.NET Backend Developer<tspan fill="#6E7781" font-weight="400" dx="10">·</tspan><tspan fill="#57606A" font-weight="400" dx="10">C#  /  ASP.NET Core  /  MS SQL Server</tspan></text>
+    <text x="34" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#512BD4">.NET Backend Developer<tspan fill="#6E7781" font-weight="400" dx="10">·</tspan><tspan fill="#57606A" font-weight="400" dx="10">C# / ASP.NET Core / MS SQL Server</tspan></text>
 
-    <rect x="34" y="140" width="97" height="24" rx="6" fill="#F3EFFE" stroke="#C4B5FD" stroke-width="1"/><text x="82.5" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#512BD4" text-anchor="middle">BSUIR · FITU</text><rect x="139" y="140" width="80" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="179.0" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#24292F" text-anchor="middle">English B1</text><rect x="227" y="140" width="63" height="24" rx="6" fill="#EBF5FF" stroke="#A9D1FF" stroke-width="1"/><text x="258.5" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#0969DA" text-anchor="middle">120 WPM</text>
+    <rect x="34" y="140" width="95" height="24" rx="6" fill="#F3EFFE" stroke="#C4B5FD" stroke-width="1"/><text x="81.5" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#512BD4" text-anchor="middle">BSUIR · FITU</text><rect x="137" y="140" width="74" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="174.0" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#24292F" text-anchor="middle">English B1</text><rect x="219" y="140" width="61" height="24" rx="6" fill="#EBF5FF" stroke="#A9D1FF" stroke-width="1"/><text x="249.5" y="155.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#0969DA" text-anchor="middle">120 WPM</text>
 
-    <!-- Right minimal code card -->
     <g transform="translate(534, 30)">
       <rect x="0" y="0" width="276" height="136" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
       <rect x="0" y="0" width="276" height="28" rx="10" fill="#EBEEF2"/>
@@ -53,6 +51,9 @@
       <text x="28" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0550AE" xml:space="preserve">string<tspan fill="#24292F"> Stack = </tspan><tspan fill="#0A3069">&quot;C# / .NET&quot;</tspan><tspan fill="#24292F">,</tspan></text>
       <text x="28" y="95" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0550AE" xml:space="preserve">string<tspan fill="#24292F"> Db    = </tspan><tspan fill="#0A3069">&quot;SQL Server&quot;</tspan><tspan fill="#24292F">,</tspan></text>
       <text x="28" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0550AE" xml:space="preserve">int   <tspan fill="#24292F"> Wpm   = </tspan><tspan fill="#953800">120</tspan><tspan fill="#24292F">);</tspan></text>
+      <rect x="162" y="104" width="2" height="14" rx="1" fill="#512BD4">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.5;0.98;1" dur="1.15s" repeatCount="indefinite"/>
+      </rect>
     </g>
   </g>
 
